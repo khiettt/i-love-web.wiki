@@ -10,5 +10,17 @@ Het vertelt de browser wat er op de pagina staat (zoals tekst, afbeeldingen, lin
 
 shift + ! + tap krijg ik gelijk een begin om te beginnen met coderen.
 
+alles wat je in een "head" element schrijft geeft informatie over de website. bijv. <titel>
+
+alles wat je in een "body" element schrijft komt ook voor in de website zelf. Bijv. <h1>, <p> etc. 
+
+wanneer je een witte regel nodig hebt gebruik je een <br> element deze heeft geen closing tag. 
+
+als je de website wilt splitten in sections kan je een <hr> element (horizontal rule) in zetten dit heeft ook geen closing tag nodig. 
+
+als je een notie voor jezelf wilt schrijven (dat niet te zien komt op je website) kan je altijd <!-- .... --> toevoegen. tussen de haakjes kan je een note voor jezelf of ander schrijven zonder het te laten zien in je website. 
+
+
+
   
 
