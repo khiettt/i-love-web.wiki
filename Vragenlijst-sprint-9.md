@@ -108,4 +108,4 @@ Ik weet dat er heel veel variaties zijn in devices en browser en dat elke browse
 24. **Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection**
 - 🤓
 
-22 punten 
+59 punten 
