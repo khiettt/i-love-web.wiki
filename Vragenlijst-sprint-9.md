@@ -24,15 +24,20 @@ Ik gebruik [console.log()](https://github.com/khiettt/the-web-is-for-everyone-in
 Daarnaast kijk ik naar foutmeldingen in de terminal wanneer de server draait. Deze foutmeldingen geven vaak aan wat er misgaat en waar in de code het probleem zit.
 
 Op basis van deze informatie pas ik mijn code aan. Als ik de fout niet direct begrijp, zoek ik de foutmelding op om een oplossing te vinden.
+
 5. **Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken**
 - 🤓
+
 6. **Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp**
 - 🤓
+
 7. **Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken**
 - 🤓
+
 8. **Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen**
 - 😅
-9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
+
+9. **Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is**
 - 🥞 
 
 _HTTP:_
@@ -47,53 +52,60 @@ _Client en server JS:_
 
 Bij server-side js draait Javascript buiten de browser (backend dus). En met client-side JavaScript kan je alleen iets op de browser veranderen dus bijvoorbeeld door [dynamische content aanpassen zonder refresh](https://github.com/Tjeerd-JW/connect-your-tribe-team-squad-page/blob/2232b793416dc2a20cf9c32719eaade0dfa91b2a/public/script.js#L17-L22)
 
-10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
+10. **Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints**
 - 🥞
 
 Een API REST is een manier waarop een client en server met elkaar communiceren. Bijvoorbeeld wanneer er een [POST methode](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f5996c73d11c163e5ad19225da33688f07c5ae3c/server.js#L90-L111) wordt uitgevoerd om data op te halen en te verwijderen. Het is hiervoor noodzakelijke om de JSON op te halen van verschillende endpoints dat doe ik bij het [ophalen van informatie](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f5996c73d11c163e5ad19225da33688f07c5ae3c/server.js#L93-L97) en bij het [verwijderen van informatie](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f5996c73d11c163e5ad19225da33688f07c5ae3c/server.js#L101-L108) 
 
-11. Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
+11. **Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
 - 🤓
-12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
-- 😅
-13. Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
+
+12. **Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen**
+- 🤓
+
+13. **Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials**
 - 🥞
 
 Je hebt 2 partials [Head](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f943a70a5508d54c046415edebf6d2c6d0ff18dc/views/partials/head.liquid#L1-L8) en [Foot](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f943a70a5508d54c046415edebf6d2c6d0ff18dc/views/partials/foot.liquid#L1-L2) daar staat je body en html in zowel als je meta. Dit is een manier van dynamisch coderen omdat je alleen de [partials](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f943a70a5508d54c046415edebf6d2c6d0ff18dc/views/index.liquid#L1) moet toevoegen aan je nieuwe liquid bestanden. 
 
-14. Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
+14. **Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken**
 - 😅
-15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
+
+15. **Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter**
 - 😅
-16. Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
-- 😅
-17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
-- 😅
-18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
+
+16. **Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view**
+- 🥞
+
+Een control flow is de volgorde en logica van wat er op de pagina verschijnt dat kan je met een if statement doen. Maar ik gebruik de [for loop](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f943a70a5508d54c046415edebf6d2c6d0ff18dc/views/index.liquid#L26-L53) om herhaling te vermeiden
+
+17. **Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
+- 🤓
+18. **Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises**
 - 🥞
 
 Een `async` functie geeft altijd een Promise terug. Met `await` [kun je wachten tot een Promise is opgelost](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/blob/f943a70a5508d54c046415edebf6d2c6d0ff18dc/server.js#L40), zodat je de uiteindelijke waarde kunt gebruiken.
 
-19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
+19. **Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
 - 🤓
 
-20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+20. **Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views**
 - 🥞
-21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 
+21. **Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter **
 - 🤓
-22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+22. **Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code**
 - 🥞
 
 https://www.figma.com/design/FBXbiHOcbmX4uIdKC59bw5/Milledoni?node-id=414-7164&t=ONcyds23Fl6Y3JGj-4
 
-23. Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+23. **Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix**
 - 🤓
-24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+24. **Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen**
 - 🥞
 
 Ik weet dat er heel veel variaties zijn in devices en browser en dat elke browser heel veel versies heeft, daarom is [browser testen](https://github.com/khiettt/the-web-is-for-everyone-interactive-functionality/issues/6#issue-4201739748) heel belangrijk. je kunt ook altijd caniuse.com gebruiken om te controleren of jouw elementen/propeties available op al deze browsers en hun versies. 
 
-24. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
+24. **Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection**
 - 🤓
 
 22 punten 
