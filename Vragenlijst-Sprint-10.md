@@ -93,12 +93,15 @@
 
 23. Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
 
--
+- 😅 1 pnt
 
 24. Ik kan scroll-driven animations inzetten om de UI beter te maken
 
--
+- 😅 1 pnt
 
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
 
-- 
+- 😅 1 pnt
+
+
+36 punten 
