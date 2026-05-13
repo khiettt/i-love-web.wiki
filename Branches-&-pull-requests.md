@@ -1,11 +1,11 @@
 ##  Wat is een branch 
 Een branch is een kopie van de main. coderen zonder wat te veranderden aan de main 
 
-## een branch aanmaken
+## een branch kan je op verschillende manieren aanmaken, de beste manier is is via een issue 
 
 - Een branch aanmkaen via issue 
 
-voordelen: 
+#### voordelen: 
 - branch de zelfde naam als de issue 
 - krijgt gelijk de getal van issue 
 - kan niet snel mis gaan 
@@ -13,16 +13,14 @@ voordelen:
 
 ### feat of fix 
 
-feat is iets toevoegen 
+**Feat** is iets toevoegen 
 
-fix is wat verbeteren
+**Fix** is wat verbeteren
 
 
 Voor een pull request heb je een template nodig (bekijk wiki van maarten repo)
 voeg rappe principe toe aan template 
-tamplte toevoege aan mapje van githb 
-
-
+template toevoege aan mapje van GitHub
 
 
 ## compare en pull request 
@@ -57,4 +55,4 @@ als je aanpassingen wilt maken kan je gewoon een nieuwe branches aanmaken.
 
 
 
-fazeal.com 
+[fazael.com ](https://fazael.com)
