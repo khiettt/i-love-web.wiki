@@ -1,0 +1,1 @@
+Ik was opzoek naar een interessante conferences en ik kwam die van Brecht De Ruyte tegen. Brecht werkt voor [IO] (https://www.iodigital.com/en/what-we-do) hij legde veel over het stylen van UI capabilities. 
