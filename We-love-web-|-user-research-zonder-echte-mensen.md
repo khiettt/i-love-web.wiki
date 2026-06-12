@@ -1,3 +1,6 @@
+Marcel Zagwijn en Laura van Olst van Bikkelhard
+
+
 ### Wat is user research?
 
 - Kijken wat mensen doen (bijvoorbeeld -> usability test, interview, enquêtes)
