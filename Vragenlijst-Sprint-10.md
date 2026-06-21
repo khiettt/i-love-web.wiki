@@ -105,7 +105,7 @@
 
 25. Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
 
-- 😅 1 pnt
+- 🍦 3 pnt | ik heb in css gebruik gemaakt van [@media prefers-color-scheme](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/public/style.css#L1-L43)
 
 
-31 punten 
+33 punten 
