@@ -5,17 +5,21 @@
 
 1. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 
-- 🍦 3 pnt 
+- 🤓 2 pnt 
 
 2. Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 
 
-- 🤓 2 pnt 
+- 🍦 3 pnt 
+
+* server-side JavaScript debuggen: `console.log()` in de terminal
+* client-side JavaScript debuggen: `console.log()` in de browser
+* Liquid code debuggen: `{{ variabel | json}}` in html
 
 3. Ik kan GET en POST routes aanmaken en request parameters gebruiken 
 
-- 🍦 3 pnt 
+- 🍦 3 pnt | In server side javascript kan ik [parameters](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L33-L37) toevoegen aan een [GET](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L32-L54) en [POST](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L79-L93) route
 
-4. Ik kan server-side JSON data fetchen uit een REST API
+4. Ik kan [server-side JSON data fetchen](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L10-L13) uit een REST API
 
 - 🍦 3 pnt 
 
@@ -25,7 +29,7 @@
 
 6. Ik snap wat de async en await keywords doen in JavaScript code
 
-- 🍦 3 pnt 
+- 🍦 3 pnt | [async](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L32) functie werkt met promises en [await](https://github.com/khiettt/user-experience-enhanced-website/blob/d60f420711ef3ceaa1b96eb6a9169cedb8020ba8/server.js#L39) wacht op de uitkomst van de promises 
 
 7. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
 
@@ -33,7 +37,7 @@
 
 8. Ik kan met een client-side fetch een werkend formulier verrijken
 
-- 🍦 3 pnt 
+- 😅 1 pnt 
 
 9. Ik kan multi-page en single-page view transitions inzetten en aanpassen
 
@@ -45,7 +49,7 @@
 
 11. Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
 
-- 🍦 3 pnt 
+- 🫣 0 pnt 
 
 12. Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
 
@@ -104,4 +108,4 @@
 - 😅 1 pnt
 
 
-36 punten 
+31 punten 
