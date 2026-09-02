@@ -26,15 +26,23 @@ Voor semester 3 heb ik 7 verschillende experimenten gekregen om het filteren en 
 
 👉 Experiment 4: Een lijst van mensen die geboren zijn voor 2000
 
-``
+`https://fdnd.directus.app/items/person?fields=name,birthdate&filter[year(birthdate)][_lt]=2000`
+
+- ik heb kunnen filteren om het geboortejaar voor het jaar 2000. Met `[_lt]` heb ik kunnen filteren **VOOR** het jaar 2000
+
 <hr>
 
 👉 Experiment 5: Een lijst van mensen die geboren zijn tussen 2000 - 2008
 
+<hr>
+
 👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
+
+<hr>
 
 👉 Experiment 7: Haal een lijst op van iedereen met de role "squad_leader"
 
+<hr>
 
 
 
