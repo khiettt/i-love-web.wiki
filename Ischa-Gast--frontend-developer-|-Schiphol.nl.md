@@ -2,7 +2,7 @@ Over accessibility:
 
 `aria-label` kan een link overschijven 
 
-Vraag aan jezelf is een`aria-label` echt nodig?
+Vraag aan jezelf is een [aria-label](https://eye-able.com/nl/blog/aria-label) echt nodig?
 
 HTML is toegenklij bij default "als je het goed gebuikt". 
 
