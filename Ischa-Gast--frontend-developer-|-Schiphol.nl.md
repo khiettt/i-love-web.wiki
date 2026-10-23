@@ -1,4 +1,4 @@
-Toegenaklijkheid: 
+Over accessibility: 
 
 `aria-label` kan een link overschijven 
 
