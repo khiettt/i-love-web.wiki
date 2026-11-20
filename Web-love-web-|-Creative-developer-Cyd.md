@@ -33,3 +33,6 @@ Bekijk `matter.js`
 Om beter te worden in creative css kan je leuke dingen namaken om Codepen 
 
 Om niet `Teveel` animaties te gebruiken kan jet beste kijken naar een motion-taal. 
+
+
+Je hoeft niet al je werk in je portfolio te zetten, zet alleen je beste werk erin.
